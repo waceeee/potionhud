@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "potionhud",
+  "version": "${version}",
+  "name": "Potion HUD",
+  "description": "Настраиваемый HUD эффектов зелий",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.potionhud.PotionHudClient"
+    ],
+    "modmenu": [
+      "com.example.potionhud.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "potionhud.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
